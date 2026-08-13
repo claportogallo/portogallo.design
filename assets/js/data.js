@@ -239,14 +239,14 @@ A ogni posto, una <strong>cartolina</strong>: davanti la città immaginaria, die
 
   // un elemento per OGNI immagine (opzionale): se la stringa è vuota, nessun testo e le foto restano attaccate
   texts: [
-    `<strong>Architetto. Designer. Illustratore. Henro - 遍路.</strong>
-Tanti volti, un unico percorso.<br><br>
-<strong>Sono Claudio Portogallo</strong>. Progetto con la testa e con le mani.<br>
-Sono <strong>architetto</strong>, <strong>designer</strong> e un po'<strong>artigiano</strong>: mi occupo di progettazione e sono <strong>BIM Coordinator</strong> con lo studio internazionale <strong>Archea Associati</strong> di Firenze; in parallelo seguo lavori indipendenti di architettura e di interni.
+    `<strong>Architetto. Designer. Illustratore. Henro – 遍路.</strong>
+Scale e strumenti diversi, un unico modo di progettare.<br><br>
+<strong>Mi chiamo Claudio Portogallo</strong>.<br>
+Sono <strong>architetto</strong>, <strong>designer</strong> e un po'<strong>artigiano</strong>. Dal 2020 sono <strong>BIM Coordinator e Consulente Associato</strong> dello studio internazionale <strong>Archea Associati</strong> di Firenze; in parallelo seguo lavori indipendenti di architettura e di interni.
 Sono anche fiero <strong>Henro</strong> — pellegrino del cammino di Shikoku: un pezzo di me che mi permette di portare nel lavoro la pazienza del viaggio, un passo alla volta.<br><br>
-Nell’atelier <strong>Ottagono.Artspace</strong> sperimento con <strong>ceramica</strong>, <strong>legno</strong>, <strong>carta</strong> e <strong>illustrazione</strong>: qui la materia mi rimette a terra e la fantasia mi spinge a sperimentare con grande libertà.<br>
+Dal 2024 sono cofondatore del collettivo artistico <strong>L'Ottagono</strong>, uno spazio dove sperimento con <strong>ceramica</strong>, <strong>legno</strong>, <strong>carta</strong> e <strong>illustrazione</strong>: qui la materia mi rimette a terra e la fantasia mi spinge a esprimermi con grande libertà.<br>
 Amo l’arte e lavoro anche con l’<strong>intelligenza artificiale</strong>, che uso ogni giorno come taccuino di ricerca visiva e come spinta per uscire dai binari dell’ordinario.<br>
-Non amo definirmi “artista”: preferisco costruire, pezzo dopo pezzo, immagini e spazi che parlano chiaro, rispettano <strong>tempi e budget</strong> e — soprattutto — fanno stare bene chi li abita.<br><br>`,
+Non sento il bisogno di definirmi “artista”: preferisco costruire, pezzo dopo pezzo, immagini e spazi che parlano chiaro, rispettano <strong>tempi e budget</strong> e — soprattutto — fanno stare bene chi li abita.<br><br>`,
     `<strong>Cosa faccio</strong><br>
 • <strong>Architettura & Interni</strong> — grandi edifici, abitazioni, retail, hospitality; concept, dettaglio e cantiere.
 • <strong>Design su misura</strong> — arredi e oggetti unici, prototipazione rapida.
@@ -256,8 +256,8 @@ Non amo definirmi “artista”: preferisco costruire, pezzo dopo pezzo, immagin
 <strong>Ascolto</strong> → <strong>Idea condivisa</strong> → <strong>Prototipo/Mockup</strong> → <strong>Consegna curata nel dettaglio</strong>
 <strong>I miei valori</strong>: chiarezza • rispetto di tempi e budget • artigianalità<br><br>
 <strong>Collaborazioni & Strumenti</strong><br>
-<strong>Archea Associati</strong> (BIM Coordinator, Architetto Progettista).
-<strong>Ottagono.Artspace</strong> (atelier).
+<strong>Archea Associati</strong> (BIM Coordinator, Architetto Progettista, Consulente Associato) 2020–oggi.
+<strong>Collettivo L'Ottagono</strong> (atelier) 2024–oggi.
 <strong>Revit/BIM</strong>, suite grafica, ceramica/legno/carta, <strong>AI</strong>.<br><br>`,
     ``,
     `<br><br><strong>Hai un’idea?</strong> Parliamone: la disegniamo, la testiamo, la realizziamo.<br><br>`,
