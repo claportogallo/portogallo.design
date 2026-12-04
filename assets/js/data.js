@@ -3,7 +3,7 @@ window.PROJECTS = {
     title: "Gelateria Firenze",
     meta: "Firenze · 2025",
     cats: ["architettura"], 
-    desc: `<strong>Firenze 2024 - Progettazione nuova gelateria</strong>
+    desc: `<strong>Firenze 2025 - Progettazione nuova gelateria</strong>
 
 Il concept per il nuovo locale di Barroccino in via del Corso ha alla base la volontà di unire elementi caratterizzanti dell’architettura e stile fiorentino con i suoi materiali e forme.
 Ciò che contraddistingue Firenze e che porta anche Barroccino nel suo spirito è l’<strong>artigianalità</strong>.
@@ -25,14 +25,18 @@ Link:
 <a href="https://www.instagram.com/barroccinofirenze/" target="_blank" rel="noopener noreferrer">Instagram</a>
 <a href="https://gelateriabarroccino.it/" target="_blank" rel="noopener noreferrer">Sito ufficiale</a>`,
     images: [
-      "assets/images/projects/a/1.jpg",
-      "assets/images/projects/a/2.jpg",
-      "assets/images/projects/a/3.jpg",
-      "assets/images/projects/a/4.jpg",
-      "assets/images/projects/a/5.jpg",
-      "assets/images/projects/a/6.jpg",
-      "assets/images/projects/a/7.jpg",
-      "assets/images/projects/a/8.jpg"
+      "assets/images/projects/a/1.webp",
+      "assets/images/projects/a/2.webp",
+      "assets/images/projects/a/3.webp",
+      "assets/images/projects/a/4.webp",
+      "assets/images/projects/a/5.webp",
+      "assets/images/projects/a/6.1.webp",
+      "assets/images/projects/a/6.2.webp",
+      "assets/images/projects/a/6.3.webp",
+      "assets/images/projects/a/7.1.webp",
+      "assets/images/projects/a/7.2.webp",
+      "assets/images/projects/a/8.1.webp",
+      "assets/images/projects/a/8.2.webp"
     ]
   },
 
@@ -54,12 +58,12 @@ Ho progettato l’intero sistema illustrativo: etichette gusti, menù, listini, 
 Link:
 <a href="https://www.google.com/maps/place/David+la+Gelateria/@43.7715218,11.2588435,681m/data=!3m2!1e3!4b1!4m6!3m5!1s0x132a5521bb1ebd35:0x5dea0a3702f2252a!8m2!3d43.771518!4d11.2614184!16s%2Fg%2F11l5b7bgg8?entry=ttu&g_ep=EgoyMDI1MDgyNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps Page</a>`, 
     images: [
-      "assets/images/projects/b/1.jpg",
-      "assets/images/projects/b/2.jpg",
-      "assets/images/projects/b/3.jpg",
-      "assets/images/projects/b/4.jpg",
-      "assets/images/projects/b/5.jpg",
-      "assets/images/projects/b/6.jpg"
+      "assets/images/projects/b/1.webp",
+      "assets/images/projects/b/2.webp",
+      "assets/images/projects/b/3.webp",
+      "assets/images/projects/b/4.webp",
+      "assets/images/projects/b/5.webp",
+      "assets/images/projects/b/6.webp"
     ]
   },
 
@@ -67,6 +71,13 @@ Link:
     title: "Home* Project", 
     meta: "Milano · 2018",
     cats: ["bimai","architettura"], 
+    // riconoscimenti mostrati nella scheda tecnica del progetto
+    awards: [
+      "Medaglia d’Oro — Premio Italiano Architettura Sostenibile 2020",
+      "3° premio — BIM&Digital Award 2020",
+      "Menzione d’onore — After the Damages International Award 2021",
+      "Pubblicato su IoArch (2018), Legno Architettura (2019), BIM Portale (2021)"
+    ],
     desc: `<strong>Milano 2018 - Progetto di tesi magistrale Politecnico</strong>
 <strong>realizzato e pubblicato con Tecla Caroli</strong>
 
@@ -91,14 +102,15 @@ Link:
 <a href="https://issuu.com/edicomedizioni/docs/la34" target="_blank" rel="noopener noreferrer">LegnoArchitettura n.34 2018</a>
 <a href="https://issuu.com/redazioneioarch/docs/issuu_ioa76" target="_blank" rel="noopener noreferrer">IoArch n.76 2018</a>`, 
     images: [
-      "assets/images/projects/c/1.jpg",
-      "assets/images/projects/c/2.jpg",
-      "assets/images/projects/c/3.jpg",
-      "assets/images/projects/c/4.jpg",
-      "assets/images/projects/c/5.jpg",
-      "assets/images/projects/c/6.jpg",
-      "assets/images/projects/c/7.jpg",
-      "assets/images/projects/c/8.jpg"
+      "assets/images/projects/c/1.webp",
+      "assets/images/projects/c/2.webp",
+      "assets/images/projects/c/3.webp",
+      "assets/images/projects/c/4.webp",
+      "assets/images/projects/c/5.webp",
+      "assets/images/projects/c/6.webp",
+      "assets/images/projects/c/7.webp",
+      "assets/images/projects/c/8.1.webp",
+      "assets/images/projects/c/8.2.webp"
     ]
   },
 
@@ -113,11 +125,11 @@ Il volume è <strong>modellato a mano</strong>, con brattee applicate una a una 
 La composizione è studiata per l’<strong>equilibrio</strong>: il piccolo ricciolo del gambo lavora da contro-peso e dà movimento al profilo. Il pezzo è rifinito con <strong>doppia cottura</strong> per resistenza e brillantezza.<br><br>
 In tavola funziona come <strong>totem domestico</strong> — scultoreo anche a vaso vuoto — e, quando serve, accoglie fiori freschi o secchi grazie al collo stretto e al corpo capiente. Un oggetto unico che unisce <strong>botanica, funzione e decorazione</strong> in un gesto contemporaneo.`, 
     images: [
-      "assets/images/projects/d/1.jpg",
-      "assets/images/projects/d/2.jpg",
-      "assets/images/projects/d/3.jpg",
-      "assets/images/projects/d/4.jpg",
-      "assets/images/projects/d/5.jpg"
+      "assets/images/projects/d/1.webp",
+      "assets/images/projects/d/2.webp",
+      "assets/images/projects/d/3.webp",
+      "assets/images/projects/d/4.webp",
+      "assets/images/projects/d/5.webp"
     ]
   },
 
@@ -144,11 +156,13 @@ A ogni posto, una <strong>gru di carta</strong> portafortuna — le stesse che l
 
 <strong>Risultato</strong> — Un sistema delicato e coerente che unisce <strong>racconto personale</strong> e <strong>cura artigianale</strong>, trasformando invito e allestimento in un’esperienza da <strong>sfogliare</strong>, <strong>toccare</strong> e <strong>custodire</strong>.`, 
     images: [
-      "assets/images/projects/e/1.jpg",
-      "assets/images/projects/e/2.jpg",
-      "assets/images/projects/e/3.jpg",
-      "assets/images/projects/e/4.jpg",
-      "assets/images/projects/e/5.jpg"
+      "assets/images/projects/e/1.webp",
+      "assets/images/projects/e/2.webp",
+      "assets/images/projects/e/3.webp",
+      "assets/images/projects/e/4.1.webp",
+      "assets/images/projects/e/4.2.webp",
+      "assets/images/projects/e/4.3.webp",
+      "assets/images/projects/e/5.webp"
     ]
   },
 
@@ -174,11 +188,13 @@ Sviluppo integrale in <strong>BIM</strong> per coordinare discipline, verificare
 <strong>Valore</strong><br>
 VILLA F mette al centro <strong>le persone</strong> (benessere e qualità dell’abitare), il <strong>pianeta</strong> (riduzione di consumi ed emissioni) e il <strong>profitto</strong> (gestione efficiente delle risorse), offrendo una casa iconica ma misurata, radicata nel clima e nella cultura del luogo.`, 
     images: [
-      "assets/images/projects/f/1.jpg",
-      "assets/images/projects/f/2.jpg",
-      "assets/images/projects/f/3.jpg",
-      "assets/images/projects/f/4.jpg",
-      "assets/images/projects/f/5.jpg"
+      "assets/images/projects/f/1.webp",
+      "assets/images/projects/f/2.1.webp",
+      "assets/images/projects/f/2.2.webp",
+      "assets/images/projects/f/3.webp",
+      "assets/images/projects/f/4.webp",
+      "assets/images/projects/f/5.1.webp",
+      "assets/images/projects/f/5.2.webp"
     ]
   },
 
@@ -199,11 +215,17 @@ Le buste sono partite per il mondo intero, raggiungendo ogni membro di quella fa
 
 A ogni posto, una <strong>cartolina</strong>: davanti la città immaginaria, dietro il <strong>menù</strong> narrato come <strong>capitoli del “Le Petit Prince”</strong> — il loro libro del cuore — con i nomi degli invitati <strong>scritti a mano</strong>, completi di indirizzo e città immaginari. Tutto, in questo progetto, è stato pensato per dire una sola cosa: <strong>l’amore trova sempre la sua forma</strong>. Unica, gentile, irripetibile. Come loro.`, 
     images: [
-      "assets/images/projects/g/1.jpg",
-      "assets/images/projects/g/2.jpg",
-      "assets/images/projects/g/3.jpg",
-      "assets/images/projects/g/4.jpg",
-      "assets/images/projects/g/5.jpg"
+      "assets/images/projects/g/1.1.webp",
+      "assets/images/projects/g/1.2.webp",
+      "assets/images/projects/g/2.1.webp",
+      "assets/images/projects/g/2.2.webp",
+      "assets/images/projects/g/2.3.webp",
+      "assets/images/projects/g/3.1.webp",
+      "assets/images/projects/g/3.2.webp",
+      "assets/images/projects/g/3.3.webp",
+      "assets/images/projects/g/4.webp",
+      "assets/images/projects/g/5.1.webp",
+      "assets/images/projects/g/5.2.webp"
     ]
   },
 
@@ -213,11 +235,11 @@ A ogni posto, una <strong>cartolina</strong>: davanti la città immaginaria, die
     cats: ["bimai"], 
     desc: "Script Revit per impaginazione e nomenclature.", 
     images: [
-      "assets/images/projects/h/1.jpg",
-      "assets/images/projects/h/2.jpg",
-      "assets/images/projects/h/3.jpg",
-      "assets/images/projects/h/4.jpg",
-      "assets/images/projects/h/5.jpg"
+      "assets/images/projects/h/1.webp",
+      "assets/images/projects/h/2.webp",
+      "assets/images/projects/h/3.webp",
+      "assets/images/projects/h/4.webp",
+      "assets/images/projects/h/5.webp"
     ]
   },
 
@@ -230,12 +252,12 @@ A ogni posto, una <strong>cartolina</strong>: davanti la città immaginaria, die
   inlineText: true,
 
   images: [
-    "assets/images/projects/i/1.jpg",
-    "assets/images/projects/i/2.jpg",
-    "assets/images/projects/i/3.jpg",
-    "assets/images/projects/i/4.jpg",
-    "assets/images/projects/i/5.jpg"
-  ],
+      "assets/images/projects/i/1.webp",
+      "assets/images/projects/i/2.webp",
+      "assets/images/projects/i/3.webp",
+      "assets/images/projects/i/4.webp",
+      "assets/images/projects/i/5.webp"
+    ],
 
   // un elemento per OGNI immagine (opzionale): se la stringa è vuota, nessun testo e le foto restano attaccate
   texts: [
@@ -271,14 +293,71 @@ Non sento il bisogno di definirmi “artista”: preferisco costruire, pezzo dop
     cats: ["artigianato"], 
     desc: "Pezzo unico artigianale.", 
     images: [
-      "assets/images/projects/j/1.jpg",
-      "assets/images/projects/j/2.jpg",
-      "assets/images/projects/j/3.jpg",
-      "assets/images/projects/j/4.jpg",
-      "assets/images/projects/j/5.jpg"
+      "assets/images/projects/j/1.webp",
+      "assets/images/projects/j/2.webp",
+      "assets/images/projects/j/3.webp",
+      "assets/images/projects/j/4.webp",
+      "assets/images/projects/j/5.webp"
     ]
   }
 };
+
+/* =====================================================================
+   ESPERIENZA, PREMI E PUBBLICAZIONI (sezioni in fondo ad "About me")
+   Per aggiungere una voce: copia un blocco { … } e cambia i testi.
+   "progetto" (facoltativo) = lettera del progetto collegato (es. "c" = Home*)
+   ===================================================================== */
+window.ESPERIENZE = [
+  { periodo: "2025 — oggi", ruolo: "Associate Consultant",
+    studio: "Marco Casamonti & Partners / Archea Associati · Firenze",
+    dettaglio: "Responsabilità su progetti specifici: coordinamento, pianificazione e rapporto con clienti e comitato scientifico." },
+  { periodo: "2020 — oggi", ruolo: "Architetto e BIM Coordinator (certificato ICMQ)",
+    studio: "Archea Associati · Firenze",
+    dettaglio: "Progettazione su progetti in tutto il mondo, dal concept all’esecutivo. Progettazione in BIM/Revit, coordinamento e formazione dei gruppi di lavoro." },
+  { periodo: "2019 — 2020", ruolo: "Architetto e BIM Specialist",
+    studio: "Area-17 Architecture & Interiors · Firenze",
+    dettaglio: "Modellazione BIM per progetto preliminare e definitivo del Gold Souk al Dubai Mall e del Rove Hotel, Dubai." },
+  { periodo: "2017 — 2018", ruolo: "Architetto e BIM Specialist",
+    studio: "AXD Studio di Arch. Scaramellini Lapointe · Milano",
+    dettaglio: "Disegni costruttivi con strumenti di progettazione parametrica per opere della Metro di Doha, Qatar." }
+];
+
+window.RICONOSCIMENTI = [
+  { anno: "2021", tipo: "Premio",
+    titolo: "Menzione d’onore — After the Damages International Award 2021",
+    dettaglio: "After the Damages Academy · HOME*, tesi di laurea magistrale con Tecla Caroli, Politecnico di Milano",
+    progetto: "c" },
+  { anno: "2020", tipo: "Premio",
+    titolo: "3° premio — BIM&Digital Award 2020, categoria Ricerca",
+    dettaglio: "BIM Portale, Cluster Build, SAIE, CNAPPC · HOME*, con Tecla Caroli",
+    progetto: "c" },
+  { anno: "2020", tipo: "Premio",
+    titolo: "Primo premio e Medaglia d’Oro — Premio Italiano Architettura Sostenibile Fassa Bortolo",
+    dettaglio: "Sezione «Architettura e tecnologie sostenibili» · Fondazione Fassa Bortolo e Università degli Studi di Ferrara · HOME*, con Tecla Caroli",
+    progetto: "c" },
+  { anno: "2013 — 18", tipo: "Premio",
+    titolo: "5 borse di studio per merito accademico",
+    dettaglio: "Politecnico di Milano · anni accademici dal 2013/14 al 2017/18" },
+  { anno: "2012", tipo: "Premio",
+    titolo: "Premio Riccardo Luchi e La Stanza Accanto — miglior diplomato",
+    dettaglio: "Liceo Artistico di Porta Romana, Firenze" },
+  { anno: "2012", tipo: "Premio",
+    titolo: "3° premio — concorso «Natura Domestica», Scenari di Innovazione 8",
+    dettaglio: "ARTEX, Centro per l’artigianato artistico e tradizionale della Toscana · «Toros Poltrona» per RosiniDivani, poltrona modulare e personalizzabile" },
+
+  { anno: "2021", tipo: "Pubblicazione",
+    titolo: "Il BIM per l’architettura di emergenza: il progetto Home*",
+    dettaglio: "BIM Portale · con Tecla Caroli",
+    progetto: "c" },
+  { anno: "2019", tipo: "Pubblicazione",
+    titolo: "HOME* — Una casa in legno per l’emergenza",
+    dettaglio: "Legno Architettura, gennaio 2019, pp. 93–99 · con Tecla Caroli",
+    progetto: "c" },
+  { anno: "2018", tipo: "Pubblicazione",
+    titolo: "Existenzminimum 2.0: HOME* — Humanitarian and (un)Ordinary Machine for Emergency",
+    dettaglio: "IoArch, luglio 2018, pp. 28–29 · con Tecla Caroli",
+    progetto: "c" }
+];
 
 window.KEY_TO_NAME = {
   a: "Gelateria Firenze",
