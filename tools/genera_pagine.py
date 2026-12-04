@@ -2,7 +2,6 @@
 """
 Genera le pagine "vere" del sito a partire da index.html e data.js:
   /progetti/<nome>.html   una per progetto (GitHub Pages la serve come /progetti/<nome>)
-  /<sezione>.html         architettura, artigianato, grafica, bimai, wedding
   /contatti.html  /privacy.html   pagine di servizio
   404.html, sitemap.xml, robots.txt, immagini di anteprima social in assets/images/og/
 
@@ -96,7 +95,7 @@ urls = ['/']
 for k, p in data.items():
     if k in drafts: continue
     slug = slugify(p.get('title', k))
-    thumb = f'assets/images/projects/{k}/thumb.webp'
+    thumb = f'assets/images/progetti/{slug}/thumb.webp'
     og = og_image(slug, thumb) if os.path.exists(thumb) else 'assets/images/og.jpg'
     title = f"{p.get('title')} — Arch. Claudio Portogallo | {BRAND}"
     write(f'progetti/{slug}.html', page(f'/progetti/{slug}', title, describe(p), og, 'article'))
@@ -109,9 +108,8 @@ SEZIONI = {
     'bimai':        ('BIM + AI', 'Progettazione BIM, coordinamento e intelligenza artificiale applicata al progetto di architettura.'),
     'wedding':      ('Wedding', 'Inviti di matrimonio illustrati e allestimenti su misura, realizzati con L’Ottagono.'),
 }
-for s, (t, d) in SEZIONI.items():
-    write(f'{s}.html', page(f'/{s}', f'{t} — {BRAND}', d, 'assets/images/og.jpg'))
-    urls.append(f'/{s}')
+# le sezioni (/architettura, /grafica…) non hanno un file proprio: le apre il sito
+# tramite 404.html, così la cartella principale resta ordinata
 
 write('contatti.html', page('/contatti', f'Contatti — {BRAND}',
       'Studio Portogallo Design, Viuzzo del Roncolino 6, Firenze. Arch. Claudio Portogallo: +39 334 3216232, portogallo.claudio@gmail.com.',
