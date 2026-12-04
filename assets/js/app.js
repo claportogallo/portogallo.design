@@ -1036,7 +1036,7 @@ const Ink = (function(){
    STATISTICHE ANONIME — Cloudflare Web Analytics (senza cookie)
    Incolla qui il token che trovi su Cloudflare → Web Analytics → il tuo sito.
    ===================================================================== */
-const CLOUDFLARE_TOKEN = '';
+const CLOUDFLARE_TOKEN = 'd449bcc876914dae93d3df3b06ce126f';
 if (CLOUDFLARE_TOKEN && PATH_MODE){
   const cf = document.createElement('script');
   cf.defer = true;

@@ -25,18 +25,18 @@ Link:
 <a href="https://www.instagram.com/barroccinofirenze/" target="_blank" rel="noopener noreferrer">Instagram</a>
 <a href="https://gelateriabarroccino.it/" target="_blank" rel="noopener noreferrer">Sito ufficiale</a>`,
     images: [
-      "assets/images/projects/a/1.webp",
-      "assets/images/projects/a/2.webp",
-      "assets/images/projects/a/3.webp",
-      "assets/images/projects/a/4.webp",
-      "assets/images/projects/a/5.webp",
-      "assets/images/projects/a/6.1.webp",
-      "assets/images/projects/a/6.2.webp",
-      "assets/images/projects/a/6.3.webp",
-      "assets/images/projects/a/7.1.webp",
-      "assets/images/projects/a/7.2.webp",
-      "assets/images/projects/a/8.1.webp",
-      "assets/images/projects/a/8.2.webp"
+      "assets/images/progetti/gelateria-firenze/1.webp",
+      "assets/images/progetti/gelateria-firenze/2.webp",
+      "assets/images/progetti/gelateria-firenze/3.webp",
+      "assets/images/progetti/gelateria-firenze/4.webp",
+      "assets/images/progetti/gelateria-firenze/5.webp",
+      "assets/images/progetti/gelateria-firenze/6.1.webp",
+      "assets/images/progetti/gelateria-firenze/6.2.webp",
+      "assets/images/progetti/gelateria-firenze/6.3.webp",
+      "assets/images/progetti/gelateria-firenze/7.1.webp",
+      "assets/images/progetti/gelateria-firenze/7.2.webp",
+      "assets/images/progetti/gelateria-firenze/8.1.webp",
+      "assets/images/progetti/gelateria-firenze/8.2.webp"
     ]
   },
 
@@ -58,12 +58,12 @@ Ho progettato l’intero sistema illustrativo: etichette gusti, menù, listini, 
 Link:
 <a href="https://www.google.com/maps/place/David+la+Gelateria/@43.7715218,11.2588435,681m/data=!3m2!1e3!4b1!4m6!3m5!1s0x132a5521bb1ebd35:0x5dea0a3702f2252a!8m2!3d43.771518!4d11.2614184!16s%2Fg%2F11l5b7bgg8?entry=ttu&g_ep=EgoyMDI1MDgyNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps Page</a>`, 
     images: [
-      "assets/images/projects/b/1.webp",
-      "assets/images/projects/b/2.webp",
-      "assets/images/projects/b/3.webp",
-      "assets/images/projects/b/4.webp",
-      "assets/images/projects/b/5.webp",
-      "assets/images/projects/b/6.webp"
+      "assets/images/progetti/new-brand-david/1.webp",
+      "assets/images/progetti/new-brand-david/2.webp",
+      "assets/images/progetti/new-brand-david/3.webp",
+      "assets/images/progetti/new-brand-david/4.webp",
+      "assets/images/progetti/new-brand-david/5.webp",
+      "assets/images/progetti/new-brand-david/6.webp"
     ]
   },
 
@@ -102,15 +102,15 @@ Link:
 <a href="https://issuu.com/edicomedizioni/docs/la34" target="_blank" rel="noopener noreferrer">LegnoArchitettura n.34 2018</a>
 <a href="https://issuu.com/redazioneioarch/docs/issuu_ioa76" target="_blank" rel="noopener noreferrer">IoArch n.76 2018</a>`, 
     images: [
-      "assets/images/projects/c/1.webp",
-      "assets/images/projects/c/2.webp",
-      "assets/images/projects/c/3.webp",
-      "assets/images/projects/c/4.webp",
-      "assets/images/projects/c/5.webp",
-      "assets/images/projects/c/6.webp",
-      "assets/images/projects/c/7.webp",
-      "assets/images/projects/c/8.1.webp",
-      "assets/images/projects/c/8.2.webp"
+      "assets/images/progetti/home-project/1.webp",
+      "assets/images/progetti/home-project/2.webp",
+      "assets/images/progetti/home-project/3.webp",
+      "assets/images/progetti/home-project/4.webp",
+      "assets/images/progetti/home-project/5.webp",
+      "assets/images/progetti/home-project/6.webp",
+      "assets/images/progetti/home-project/7.webp",
+      "assets/images/progetti/home-project/8.1.webp",
+      "assets/images/progetti/home-project/8.2.webp"
     ]
   },
 
@@ -125,11 +125,11 @@ Il volume è <strong>modellato a mano</strong>, con brattee applicate una a una 
 La composizione è studiata per l’<strong>equilibrio</strong>: il piccolo ricciolo del gambo lavora da contro-peso e dà movimento al profilo. Il pezzo è rifinito con <strong>doppia cottura</strong> per resistenza e brillantezza.<br><br>
 In tavola funziona come <strong>totem domestico</strong> — scultoreo anche a vaso vuoto — e, quando serve, accoglie fiori freschi o secchi grazie al collo stretto e al corpo capiente. Un oggetto unico che unisce <strong>botanica, funzione e decorazione</strong> in un gesto contemporaneo.`, 
     images: [
-      "assets/images/projects/d/1.webp",
-      "assets/images/projects/d/2.webp",
-      "assets/images/projects/d/3.webp",
-      "assets/images/projects/d/4.webp",
-      "assets/images/projects/d/5.webp"
+      "assets/images/progetti/vaso-c/1.webp",
+      "assets/images/progetti/vaso-c/2.webp",
+      "assets/images/progetti/vaso-c/3.webp",
+      "assets/images/progetti/vaso-c/4.webp",
+      "assets/images/progetti/vaso-c/5.webp"
     ]
   },
 
@@ -156,13 +156,13 @@ A ogni posto, una <strong>gru di carta</strong> portafortuna — le stesse che l
 
 <strong>Risultato</strong> — Un sistema delicato e coerente che unisce <strong>racconto personale</strong> e <strong>cura artigianale</strong>, trasformando invito e allestimento in un’esperienza da <strong>sfogliare</strong>, <strong>toccare</strong> e <strong>custodire</strong>.`, 
     images: [
-      "assets/images/projects/e/1.webp",
-      "assets/images/projects/e/2.webp",
-      "assets/images/projects/e/3.webp",
-      "assets/images/projects/e/4.1.webp",
-      "assets/images/projects/e/4.2.webp",
-      "assets/images/projects/e/4.3.webp",
-      "assets/images/projects/e/5.webp"
+      "assets/images/progetti/wedding-m-s/1.webp",
+      "assets/images/progetti/wedding-m-s/2.webp",
+      "assets/images/progetti/wedding-m-s/3.webp",
+      "assets/images/progetti/wedding-m-s/4.1.webp",
+      "assets/images/progetti/wedding-m-s/4.2.webp",
+      "assets/images/progetti/wedding-m-s/4.3.webp",
+      "assets/images/progetti/wedding-m-s/5.webp"
     ]
   },
 
@@ -188,13 +188,13 @@ Sviluppo integrale in <strong>BIM</strong> per coordinare discipline, verificare
 <strong>Valore</strong><br>
 VILLA F mette al centro <strong>le persone</strong> (benessere e qualità dell’abitare), il <strong>pianeta</strong> (riduzione di consumi ed emissioni) e il <strong>profitto</strong> (gestione efficiente delle risorse), offrendo una casa iconica ma misurata, radicata nel clima e nella cultura del luogo.`, 
     images: [
-      "assets/images/projects/f/1.webp",
-      "assets/images/projects/f/2.1.webp",
-      "assets/images/projects/f/2.2.webp",
-      "assets/images/projects/f/3.webp",
-      "assets/images/projects/f/4.webp",
-      "assets/images/projects/f/5.1.webp",
-      "assets/images/projects/f/5.2.webp"
+      "assets/images/progetti/concept-villa-dubai/1.webp",
+      "assets/images/progetti/concept-villa-dubai/2.1.webp",
+      "assets/images/progetti/concept-villa-dubai/2.2.webp",
+      "assets/images/progetti/concept-villa-dubai/3.webp",
+      "assets/images/progetti/concept-villa-dubai/4.webp",
+      "assets/images/progetti/concept-villa-dubai/5.1.webp",
+      "assets/images/progetti/concept-villa-dubai/5.2.webp"
     ]
   },
 
@@ -215,17 +215,17 @@ Le buste sono partite per il mondo intero, raggiungendo ogni membro di quella fa
 
 A ogni posto, una <strong>cartolina</strong>: davanti la città immaginaria, dietro il <strong>menù</strong> narrato come <strong>capitoli del “Le Petit Prince”</strong> — il loro libro del cuore — con i nomi degli invitati <strong>scritti a mano</strong>, completi di indirizzo e città immaginari. Tutto, in questo progetto, è stato pensato per dire una sola cosa: <strong>l’amore trova sempre la sua forma</strong>. Unica, gentile, irripetibile. Come loro.`, 
     images: [
-      "assets/images/projects/g/1.1.webp",
-      "assets/images/projects/g/1.2.webp",
-      "assets/images/projects/g/2.1.webp",
-      "assets/images/projects/g/2.2.webp",
-      "assets/images/projects/g/2.3.webp",
-      "assets/images/projects/g/3.1.webp",
-      "assets/images/projects/g/3.2.webp",
-      "assets/images/projects/g/3.3.webp",
-      "assets/images/projects/g/4.webp",
-      "assets/images/projects/g/5.1.webp",
-      "assets/images/projects/g/5.2.webp"
+      "assets/images/progetti/wedding-c-g/1.1.webp",
+      "assets/images/progetti/wedding-c-g/1.2.webp",
+      "assets/images/progetti/wedding-c-g/2.1.webp",
+      "assets/images/progetti/wedding-c-g/2.2.webp",
+      "assets/images/progetti/wedding-c-g/2.3.webp",
+      "assets/images/progetti/wedding-c-g/3.1.webp",
+      "assets/images/progetti/wedding-c-g/3.2.webp",
+      "assets/images/progetti/wedding-c-g/3.3.webp",
+      "assets/images/progetti/wedding-c-g/4.webp",
+      "assets/images/progetti/wedding-c-g/5.1.webp",
+      "assets/images/progetti/wedding-c-g/5.2.webp"
     ]
   },
 
@@ -235,11 +235,11 @@ A ogni posto, una <strong>cartolina</strong>: davanti la città immaginaria, die
     cats: ["bimai"], 
     desc: "Script Revit per impaginazione e nomenclature.", 
     images: [
-      "assets/images/projects/h/1.webp",
-      "assets/images/projects/h/2.webp",
-      "assets/images/projects/h/3.webp",
-      "assets/images/projects/h/4.webp",
-      "assets/images/projects/h/5.webp"
+      "assets/images/progetti/automation-h/1.webp",
+      "assets/images/progetti/automation-h/2.webp",
+      "assets/images/progetti/automation-h/3.webp",
+      "assets/images/progetti/automation-h/4.webp",
+      "assets/images/progetti/automation-h/5.webp"
     ]
   },
 
@@ -252,11 +252,11 @@ A ogni posto, una <strong>cartolina</strong>: davanti la città immaginaria, die
   inlineText: true,
 
   images: [
-      "assets/images/projects/i/1.webp",
-      "assets/images/projects/i/2.webp",
-      "assets/images/projects/i/3.webp",
-      "assets/images/projects/i/4.webp",
-      "assets/images/projects/i/5.webp"
+      "assets/images/progetti/about-me/1.webp",
+      "assets/images/progetti/about-me/2.webp",
+      "assets/images/progetti/about-me/3.webp",
+      "assets/images/progetti/about-me/4.webp",
+      "assets/images/progetti/about-me/5.webp"
     ],
 
   // un elemento per OGNI immagine (opzionale): se la stringa è vuota, nessun testo e le foto restano attaccate
@@ -293,11 +293,11 @@ Non sento il bisogno di definirmi “artista”: preferisco costruire, pezzo dop
     cats: ["artigianato"], 
     desc: "Pezzo unico artigianale.", 
     images: [
-      "assets/images/projects/j/1.webp",
-      "assets/images/projects/j/2.webp",
-      "assets/images/projects/j/3.webp",
-      "assets/images/projects/j/4.webp",
-      "assets/images/projects/j/5.webp"
+      "assets/images/progetti/scultura-j/1.webp",
+      "assets/images/progetti/scultura-j/2.webp",
+      "assets/images/progetti/scultura-j/3.webp",
+      "assets/images/progetti/scultura-j/4.webp",
+      "assets/images/progetti/scultura-j/5.webp"
     ]
   }
 };
