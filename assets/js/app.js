@@ -1046,7 +1046,7 @@ if (CLOUDFLARE_TOKEN && PATH_MODE){
 }
 
 /* =====================================================================
-   AVVIO: puntini uno dopo l'altro → onda → logo che atterra →
+   AVVIO: puntini uno dopo l'altro → logo che atterra →
    segnalibri che scendono → card che si appoggiano
    ===================================================================== */
 injectCardOverlays();
@@ -1085,7 +1085,7 @@ async function runDots(){
 }
 runDots().then(finishBoot);
 
-// FASE 2: onda dei puntini → il logo vola al suo posto → segnalibri e card
+// FASE 2: puntini accesi → il logo vola al suo posto → segnalibri e card
 function finishBoot(){
   preDots.forEach(d => d.classList.add('on'));
   const preImg = preloader && preloader.querySelector('.logo-pre');
@@ -1115,9 +1115,8 @@ function finishBoot(){
     return;
   }
 
-  // a) onda dei puntini
-  preloader.classList.add('wave');
-  const WAVE = 500 + preDots.length * 30;
+  // a) breve pausa a puntini accesi (senza onda)
+  const WAVE = 250;
 
   // b) il foglio si dissolve, il logo vola al suo posto, poi la home
   setTimeout(() => {
