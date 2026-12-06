@@ -5,6 +5,9 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
 <title>Gelateria Barroccino – Torre degli Agli · modello 3D, tavole e foto</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -45,7 +48,7 @@ body{background-color:var(--paper);background-image:radial-gradient(circle,var(-
 #stage{position:fixed;inset:0}
 canvas{display:block;width:100%;height:100%;outline:none}
 
-.title{position:fixed;left:calc(var(--logo-l) + var(--logo-w) + 14px);top:calc(18px + env(safe-area-inset-top,0px));
+.title{position:fixed;left:calc(var(--logo-l) + var(--logo-w) + 14px);top:calc(var(--logo-t) + env(safe-area-inset-top,0px));height:var(--logo-h);box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;overflow:hidden;
   pointer-events:none;max-width:calc(100vw - var(--logo-l) - var(--logo-w) - 14px - 120px);padding:10px 14px 11px;border-radius:16px;background:var(--panel);border:1px solid var(--line);
   backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .title h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(24px,4.6vw,38px);
@@ -63,11 +66,11 @@ canvas{display:block;width:100%;height:100%;outline:none}
 #gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:20px;background-color:var(--paper);
   background-image:radial-gradient(circle,var(--dot) 1.1px,transparent 1.6px);background-size:22px 22px;background-position:11px 11px}
 #gate[hidden]{display:none}
-#gate form{width:min(360px,100%);background:var(--panel-solid);border:1px solid var(--line);border-radius:20px;padding:26px 24px 22px;box-shadow:0 10px 40px rgba(0,0,0,.06)}
-#gate .gl{display:block;height:84px;width:auto;margin:0 0 16px}
+#gate form{text-align:center;width:min(360px,100%);background:var(--panel-solid);border:1px solid var(--line);border-radius:20px;padding:26px 24px 22px;box-shadow:0 10px 40px rgba(0,0,0,.06)}
+#gate .gl{display:block;height:84px;width:auto;margin:0 auto 16px}
 #gate h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:32px;line-height:1;margin:0}
 #gate .sub{margin:.5em 0 18px;font-size:13.5px;color:var(--ink-soft);line-height:1.4}
-#gate label{display:block;font-size:12.5px;font-weight:600;color:var(--ink-soft);margin:12px 0 5px}
+#gate label{text-align:left;display:block;font-size:12.5px;font-weight:600;color:var(--ink-soft);margin:12px 0 5px}
 #gate input{width:100%;font:16px/1.2 "Instrument Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:11px 12px;outline:none}
 #gate input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(36,80,61,.15)}
 #gate button{margin-top:18px;width:100%;height:46px;border:0;border-radius:999px;background:var(--green);color:var(--green-ink);font:600 15px "Instrument Sans",system-ui,sans-serif;cursor:pointer}
@@ -160,6 +163,7 @@ button:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
 .gal-go[hidden]{display:none}
 @media (max-width:640px){.gal-nav{display:none}.gal-bottom{flex-direction:column-reverse;align-items:stretch}.gal-go{align-self:center}}
 @media (min-width:760px){ .title p{font-size:14px} }
+@media (max-width:640px){ .title{padding:8px 12px} .title h1{font-size:21px} .title p{font-size:11.5px;line-height:1.3;margin-top:.35em} }
 .ctx{position:fixed;left:var(--logo-l);top:calc(var(--logo-t) + var(--logo-h) + 14px + env(safe-area-inset-top,0px));display:flex;gap:6px;flex-wrap:wrap;z-index:4}
 .ctx[hidden],.ctx button[hidden]{display:none}
 .ctx button{height:38px;border-radius:999px;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
