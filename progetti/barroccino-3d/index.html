@@ -45,20 +45,42 @@ body{background-color:var(--paper);background-image:radial-gradient(circle,var(-
 #stage{position:fixed;inset:0}
 canvas{display:block;width:100%;height:100%;outline:none}
 
-.title{position:fixed;left:max(12px,env(safe-area-inset-left));top:calc(12px + env(safe-area-inset-top,0px));
-  pointer-events:none;max-width:calc(100vw - 92px);padding:10px 14px 11px;border-radius:16px;background:var(--panel);border:1px solid var(--line);
+.title{position:fixed;left:calc(var(--logo-l) + var(--logo-w) + 14px);top:calc(18px + env(safe-area-inset-top,0px));
+  pointer-events:none;max-width:calc(100vw - var(--logo-l) - var(--logo-w) - 14px - 120px);padding:10px 14px 11px;border-radius:16px;background:var(--panel);border:1px solid var(--line);
   backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .title h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(24px,4.6vw,38px);
   line-height:.95;margin:0;letter-spacing:-.01em}
 .title p{margin:.45em 0 0;font-size:13px;color:var(--ink-soft);line-height:1.35}
 
+.site-logo{position:fixed;left:var(--logo-l);top:calc(var(--logo-t) + env(safe-area-inset-top,0px));z-index:6;display:block;line-height:0}
+.site-logo img{height:var(--logo-h);width:auto;display:block}
+:root{--logo-h:120px;--logo-w:79px;--logo-l:max(20px,env(safe-area-inset-left));--logo-t:18px}
+@media (max-width:900px){:root{--logo-l:max(12px,env(safe-area-inset-left));--logo-t:15px}}
+.legal{position:fixed;left:0;right:0;bottom:calc(4px + env(safe-area-inset-bottom,0px));margin:0;padding:0 12px;text-align:center;
+  font-size:10.5px;line-height:1.3;color:var(--ink-soft);pointer-events:none;z-index:1}
+@media (max-width:640px){.legal{font-size:9.5px}.views{bottom:calc(44px + env(safe-area-inset-bottom,0px))}
+  .versions{bottom:calc(104px + env(safe-area-inset-bottom,0px))}.hint,.card{bottom:calc(150px + env(safe-area-inset-bottom,0px))}}
+#gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:20px;background-color:var(--paper);
+  background-image:radial-gradient(circle,var(--dot) 1.1px,transparent 1.6px);background-size:22px 22px;background-position:11px 11px}
+#gate[hidden]{display:none}
+#gate form{width:min(360px,100%);background:var(--panel-solid);border:1px solid var(--line);border-radius:20px;padding:26px 24px 22px;box-shadow:0 10px 40px rgba(0,0,0,.06)}
+#gate .gl{display:block;height:84px;width:auto;margin:0 0 16px}
+#gate h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:32px;line-height:1;margin:0}
+#gate .sub{margin:.5em 0 18px;font-size:13.5px;color:var(--ink-soft);line-height:1.4}
+#gate label{display:block;font-size:12.5px;font-weight:600;color:var(--ink-soft);margin:12px 0 5px}
+#gate input{width:100%;font:16px/1.2 "Instrument Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:11px 12px;outline:none}
+#gate input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(36,80,61,.15)}
+#gate button{margin-top:18px;width:100%;height:46px;border:0;border-radius:999px;background:var(--green);color:var(--green-ink);font:600 15px "Instrument Sans",system-ui,sans-serif;cursor:pointer}
+#gate button:disabled{opacity:.6;cursor:wait}
+#gate .err{min-height:1.3em;margin:12px 0 0;font-size:13px;color:#b3261e}
+#gate .fine{margin:14px 0 0;font-size:11px;line-height:1.35;color:var(--ink-soft)}
 .topbtns{position:fixed;right:max(14px,env(safe-area-inset-right));top:calc(14px + env(safe-area-inset-top,0px));display:flex;gap:8px}
 .icon{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--panel);
   backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
 .icon svg{width:20px;height:20px}
 .icon[aria-pressed="true"]{background:var(--green);color:var(--green-ink);border-color:transparent}
 
-.views{position:fixed;left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;padding:0 12px;pointer-events:none}
+.views{position:fixed;left:0;right:0;bottom:calc(30px + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;padding:0 12px;pointer-events:none}
 .views .track{pointer-events:auto;display:flex;gap:4px;padding:5px;border-radius:999px;background:var(--panel);
   border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
   overflow-x:auto;scrollbar-width:none;max-width:100%}
@@ -69,12 +91,12 @@ canvas{display:block;width:100%;height:100%;outline:none}
 .views .galbtn{display:flex;align-items:center;gap:7px;padding:5px 14px 5px 5px;box-shadow:inset 0 0 0 1px var(--brass)}
 .views .galbtn img{width:30px;height:30px;border-radius:50%;object-fit:cover}
 
-.versions{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(74px + env(safe-area-inset-bottom,0px));display:flex;gap:2px;padding:3px;
+.versions{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(90px + env(safe-area-inset-bottom,0px));display:flex;gap:2px;padding:3px;
   border-radius:999px;background:var(--panel);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .versions button{border:0;background:transparent;color:var(--ink-soft);font:500 13px/1 "Instrument Sans",system-ui,sans-serif;padding:9px 13px;border-radius:999px;cursor:pointer;white-space:nowrap}
 .versions button[aria-pressed="true"]{background:var(--ink);color:var(--panel-solid)}
 .versions[aria-busy="true"]{opacity:.6;pointer-events:none}
-.hint{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(124px + env(safe-area-inset-bottom,0px));
+.hint{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(140px + env(safe-area-inset-bottom,0px));
   font-size:13px;color:var(--ink-soft);background:var(--panel);border:1px solid var(--line);padding:7px 12px;border-radius:999px;
   backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);pointer-events:none;transition:opacity .4s;max-width:calc(100vw - 32px);text-align:center;line-height:1.35}
 
@@ -97,7 +119,7 @@ canvas{display:block;width:100%;height:100%;outline:none}
 .cut output{color:var(--ink-soft);font-variant-numeric:tabular-nums}
 input[type=range]{width:100%;accent-color:var(--green)}
 
-.card{position:fixed;left:max(14px,env(safe-area-inset-left));bottom:calc(124px + env(safe-area-inset-bottom,0px));width:min(320px,calc(100vw - 28px));
+.card{position:fixed;left:max(14px,env(safe-area-inset-left));bottom:calc(140px + env(safe-area-inset-bottom,0px));width:min(320px,calc(100vw - 28px));
   background:var(--panel-solid);border:1px solid var(--line);border-left:3px solid var(--brass);border-radius:14px;padding:12px 40px 12px 14px;
   box-shadow:0 18px 40px -18px rgba(0,0,0,.35);display:none}
 .card.open{display:block}
@@ -138,7 +160,7 @@ button:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
 .gal-go[hidden]{display:none}
 @media (max-width:640px){.gal-nav{display:none}.gal-bottom{flex-direction:column-reverse;align-items:stretch}.gal-go{align-self:center}}
 @media (min-width:760px){ .title p{font-size:14px} }
-.ctx{position:fixed;left:max(12px,env(safe-area-inset-left));top:calc(112px + env(safe-area-inset-top,0px));display:flex;gap:6px;flex-wrap:wrap;z-index:4}
+.ctx{position:fixed;left:var(--logo-l);top:calc(var(--logo-t) + var(--logo-h) + 14px + env(safe-area-inset-top,0px));display:flex;gap:6px;flex-wrap:wrap;z-index:4}
 .ctx[hidden],.ctx button[hidden]{display:none}
 .ctx button{height:38px;border-radius:999px;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
   color:var(--ink);font:500 14px/1 "Instrument Sans",system-ui,sans-serif;padding:0 14px;cursor:pointer}
@@ -169,12 +191,17 @@ button:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
 <body>
 <div id="stage"></div>
 
+<a class="site-logo" href="/" aria-label="Portogallo.Design, vai alla home page"><img src="/assets/images/logo.png" alt="Portogallo.Design"></a>
+
 <header class="title">
   <h1>Gelateria Barroccino</h1>
   <p>Via Torre degli Agli, Firenze<br>Restyling, arch. Claudio Portogallo</p>
 </header>
 
 <div class="topbtns">
+  <button class="icon" id="btnExit" aria-label="Esci e richiedi di nuovo la password" title="Esci">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/><path d="M10 16l-4-4 4-4"/><path d="M6 12h10"/></svg>
+  </button>
   <button class="icon" id="btnLayers" aria-pressed="false" aria-label="Mostra e nascondi parti del modello">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3 2.5 8 12 13l9.5-5L12 3Z"/><path d="m2.5 12.5 9.5 5 9.5-5"/><path d="m2.5 16.5 9.5 5 9.5-5" opacity=".55"/></svg>
   </button>
@@ -222,12 +249,29 @@ button:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
 </div>
 <nav class="views"><div class="track" id="views"></div></nav>
 
+<p class="legal">Documenti strettamente riservati all'arch. Claudio Portogallo e al committente. Riproduzione e diffusione vietate senza autorizzazione. © 2026</p>
+
+<div id="gate" hidden>
+  <form id="gateForm" autocomplete="on">
+    <img class="gl" src="/assets/images/logo.png" alt="Portogallo.Design">
+    <h1>Gelateria Barroccino</h1>
+    <p class="sub">Area riservata. Inserisci nome utente e password ricevuti dall'architetto.</p>
+    <label for="gUser">Nome utente</label>
+    <input id="gUser" name="username" autocomplete="username" autocapitalize="off" spellcheck="false" required>
+    <label for="gPass">Password</label>
+    <input id="gPass" name="password" type="password" autocomplete="current-password" required>
+    <button type="submit" id="gBtn">Entra</button>
+    <p class="err" id="gErr" role="alert"></p>
+    <p class="fine">Documenti strettamente riservati all'arch. Claudio Portogallo e al committente. Riproduzione e diffusione vietate senza autorizzazione.</p>
+  </form>
+</div>
+
 <div id="loader"><div><div class="w">Barroccino</div><div class="bar"><i></i></div></div></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 <script>
-(async function(){
+window.__runApp=async function(){
 const getJSON=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json();});
 const getBin=u=>fetch(u.replace(/\.txt$/,'.bin')).then(r=>{if(!r.ok)throw new Error(u);return r.arrayBuffer();}).then(b=>new Uint8Array(b));
 let M, RS, TV, PH;
@@ -705,6 +749,52 @@ requestAnimationFrame(loop);
 setTimeout(()=>{goView('insieme');},60);
 const L=document.getElementById('loader'); L.style.opacity=0; setTimeout(()=>L.remove(),700);
 window.__setVersion=setVersion; window.__openFoto=i=>openGal(i,PH,'Foto dello stato di fatto'); window.__openTav=openTav; window.__goFromTavola=(i,j)=>{ti=i;const h=TV[i].hs[j];goFromTavola(h.v,h.label,h.ver);}; window.__ready=true; window.__goView=goView; window.__openGal=openGal;
+};
+</script>
+<script>
+(function(){
+const SALT='9da79d30f1c0e62fb47f7851a9112ee4', ITER=250000, DB='barroccino-3d';
+const gate=document.getElementById('gate'), form=document.getElementById('gateForm'), err=document.getElementById('gErr'), btn=document.getElementById('gBtn'), loader=document.getElementById('loader');
+const hex=h=>new Uint8Array(h.match(/../g).map(x=>parseInt(x,16)));
+const norm=u=>u.trim().replace(/\s+/g,' ').toLowerCase();
+function db(){return new Promise((res,rej)=>{const r=indexedDB.open(DB,1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);});}
+async function store(mode,fn){const d=await db();return new Promise((res,rej)=>{const t=d.transaction('k',mode);const q=fn(t.objectStore('k'));t.oncomplete=()=>res(q&&q.result);t.onerror=()=>rej(t.error);});}
+async function derive(u,p){
+  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(norm(u)+'\u0000'+p.trim()),'PBKDF2',false,['deriveBits']);
+  return crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:hex(SALT),iterations:ITER},base,256);
+}
+async function verify(raw){
+  try{const k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+    const b=await fetch('check.enc',{cache:'no-cache'}).then(r=>r.arrayBuffer());
+    const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:new Uint8Array(b,0,12)},k,new Uint8Array(b,12));
+    return new TextDecoder().decode(pt)==='barroccino-ok';}catch(e){return false;}
+}
+async function controlled(){
+  await navigator.serviceWorker.register('sw.js',{scope:'./'});
+  await navigator.serviceWorker.ready;
+  if(navigator.serviceWorker.controller) return;
+  await new Promise(res=>{const t=setTimeout(()=>location.reload(),5000);navigator.serviceWorker.addEventListener('controllerchange',()=>{clearTimeout(t);res();},{once:true});});
+}
+async function enter(){gate.hidden=true;loader.style.display='';await controlled();window.__runApp();}
+function showGate(msg){loader.style.display='none';gate.hidden=false;err.textContent=msg||'';document.getElementById('gUser').focus();}
+document.getElementById('btnExit').onclick=async()=>{await store('readwrite',s=>s.delete('key'));if(navigator.serviceWorker.controller)navigator.serviceWorker.controller.postMessage('key-changed');location.reload();};
+form.addEventListener('submit',async e=>{
+  e.preventDefault(); btn.disabled=true; err.textContent='';
+  try{
+    const raw=await derive(document.getElementById('gUser').value,document.getElementById('gPass').value);
+    if(!(await verify(raw))){err.textContent='Nome utente o password non corretti.';return;}
+    await store('readwrite',s=>s.put(raw,'key'));
+    if(navigator.serviceWorker.controller)navigator.serviceWorker.controller.postMessage('key-changed');
+    await enter();
+  }catch(x){err.textContent='Qualcosa non ha funzionato. Riprova.';}
+  finally{btn.disabled=false;}
+});
+(async()=>{
+  if(!('serviceWorker' in navigator)||!window.crypto||!crypto.subtle||!window.indexedDB){
+    showGate('Questo browser non può aprire l\'area riservata (succede in alcune finestre di navigazione privata). Prova con Safari o Chrome in una finestra normale.');form.querySelector('button').disabled=true;return;}
+  let raw=null; try{raw=await store('readonly',s=>s.get('key'));}catch(e){}
+  if(raw&&await verify(raw)) enter(); else showGate();
+})();
 })();
 </script>
 </body>
