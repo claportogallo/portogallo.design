@@ -98,7 +98,7 @@ canvas{display:block;width:100%;height:100%;outline:none}
 
 .versions{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(90px + env(safe-area-inset-bottom,0px));display:flex;gap:2px;padding:3px;
   border-radius:999px;background:var(--panel);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.versions button{border:0;background:transparent;color:var(--ink-soft);font:500 13px/1 "Instrument Sans",system-ui,sans-serif;padding:9px 13px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.versions button{border:0;background:transparent;color:var(--ink-soft);font:500 13px/1 "Instrument Sans",system-ui,sans-serif;padding:9px 11px;border-radius:999px;cursor:pointer;white-space:nowrap}
 .versions button[aria-pressed="true"]{background:var(--ink);color:var(--panel-solid)}
 .versions[aria-busy="true"]{opacity:.6;pointer-events:none}
 .hint{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(140px + env(safe-area-inset-bottom,0px));
@@ -250,8 +250,9 @@ button:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
 
 <div class="versions" id="versions" role="group" aria-label="Versione del progetto">
   <button data-ver="fatto" aria-pressed="false">Stato di fatto</button>
-  <button data-ver="prima" aria-pressed="false">Prima versione</button>
-  <button data-ver="attuale" aria-pressed="true">Versione attuale</button>
+  <button data-ver="prima" aria-pressed="false">Versione 1</button>
+  <button data-ver="seconda" aria-pressed="false">Versione 2</button>
+  <button data-ver="attuale" aria-pressed="true">Versione 3</button>
 </div>
 <nav class="views"><div class="track" id="views"></div></nav>
 
@@ -453,6 +454,14 @@ const V={
   bLong:{hidden:true,ortho:true,sec:['z',-1,2.55],dir:[0,0,1],tgt:[-1.45,0.95,0.8],fit:[2.4,0.95],cut:100,roof:true},
   bTras:{hidden:true,ortho:true,sec:['x',1,-3.0],dir:[-1,0,0],tgt:[-0.3,0.95,1.1],fit:[1.6,0.95],cut:100,roof:true},
   pLuci:{hidden:true,plan:true,cutH:2.55,roof:false},
+  aArco:{hidden:true,ortho:true,sec:['z',-1,-0.3],dir:[0,0,1],tgt:[-3.925,1.5,-1.4],fit:[0.75,1.6],cut:100,roof:true},
+  aMerch:{hidden:true,ortho:true,sec:['z',-1,-0.3],dir:[0,0,1],tgt:[-5.035,1.5,-1.34],fit:[0.75,1.6],cut:100,roof:true},
+  aBach:{hidden:true,ortho:true,sec:['z',-1,-0.3],dir:[0,0,1],tgt:[-2.815,1.95,-1.34],fit:[0.75,1.1],cut:100,roof:true},
+  sBar:{hidden:true,ortho:true,dir:[0,0,1],tgt:[-3.945,3.17,3.47],fit:[1.55,0.4],cut:100,roof:true},
+  sGel:{hidden:true,ortho:true,dir:[0,0,1],tgt:[-0.495,3.17,3.47],fit:[1.55,0.4],cut:100,roof:true},
+  sLab:{hidden:true,ortho:true,dir:[0,0,1],tgt:[4.035,3.17,3.47],fit:[1.55,0.4],cut:100,roof:true},
+  sSez:{hidden:true,ortho:true,sec:['x',-1,-3.9],dir:[1,0,0],tgt:[-3.9,3.1,3.3],fit:[0.45,0.4],cut:100,roof:true},
+  sAxo:{hidden:true,dir:[-0.5,0.05,0.86],tgt:[-3.945,3.05,3.45],fit:[1.5,0.62],fov:30,cut:100,roof:true},
   fEst:{hidden:true,pos:[-12,1.6,11],tgt:[-2,2.0,3],cut:100,roof:true},
   fGel:{hidden:true,pos:[-0.5,1.5,7.6],tgt:[-0.5,1.8,3.3],cut:100,roof:true},
   fBar:{hidden:true,pos:[-3.95,1.5,7.6],tgt:[-3.95,1.8,3.3],cut:100,roof:true},
@@ -627,7 +636,7 @@ async function setVersion(k){
   cur=models[k];
   Object.entries(models).forEach(([kk,md])=>md.root.visible=(kk===k));
   verEl.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ver===k));
-  showHint({fatto:'Stai guardando lo stato di fatto, com\'è oggi il locale.',prima:'Stai guardando la prima versione del progetto.',attuale:'Stai guardando la versione attuale del progetto.'}[k]);
+  showHint({fatto:'Stai guardando lo stato di fatto, com\'è oggi il locale.',prima:'Stai guardando la versione 1 del progetto.',seconda:'Stai guardando la versione 2 del progetto.',attuale:'Stai guardando la versione 3, quella attuale.'}[k]);
   requestRender();
 }
 verEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setVersion(b.dataset.ver);});
@@ -643,7 +652,7 @@ setList(RS,'Render del progetto');
 function showR(i){
   const RS=GL; gi=(i+RS.length)%RS.length; const r=RS[gi];
   galImg.src=r.src; galImg.alt=r.cap; galCap.textContent=r.cap; galCount.textContent=`${glName} · ${gi+1} di ${RS.length}`;
-  galGo.hidden=!r.v; galGo.textContent=r.ver==='prima'?'Vedi nella prima versione 3D':r.ver==='fatto'?'Vedi nello stato di fatto 3D':'Vedi nel modello 3D';
+  galGo.hidden=!r.v; galGo.textContent={prima:'Vedi nella versione 1 in 3D',seconda:'Vedi nella versione 2 in 3D',fatto:'Vedi nello stato di fatto 3D'}[r.ver]||'Vedi nella versione 3 in 3D';
   galThumbs.querySelectorAll('button').forEach((b,j)=>{b.setAttribute('aria-current',j===gi);if(j===gi)b.scrollIntoView({block:'nearest',inline:'center',behavior:reduce?'auto':'smooth'});});
 }
 function openGal(i,L,name){if(L)setList(L,name);lastFocus=document.activeElement;gal.classList.add('open');showR(i??gi);document.getElementById('galClose').focus();}
