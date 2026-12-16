@@ -1,0 +1,312 @@
+[
+{
+"src": "render/20.jpg",
+"th": "render/20_th.jpg",
+"w": 2200,
+"h": 1764,
+"ed": "all",
+"cap": "Il complesso a volo d'uccello",
+"view": {
+"b": "all",
+"t": "plan"
+}
+},
+{
+"src": "render/21.jpg",
+"th": "render/21_th.jpg",
+"w": 2200,
+"h": 1198,
+"ed": "all",
+"cap": "Il complesso nel quartiere di Castello",
+"view": {
+"b": "all",
+"t": "axo"
+}
+},
+{
+"src": "render/01.jpg",
+"th": "render/01_th.jpg",
+"w": 2200,
+"h": 1375,
+"ed": "A",
+"cap": "Edificio A, ingresso e piazza",
+"view": {
+"b": "A",
+"t": "eye",
+"d": "D",
+"dist": 30,
+"off": -0.35,
+"toff": -0.1
+}
+},
+{
+"src": "render/02.jpg",
+"th": "render/02_th.jpg",
+"w": 2200,
+"h": 1375,
+"ed": "A",
+"cap": "Edificio A, fronte su strada",
+"view": {
+"b": "A",
+"t": "eye",
+"d": "D",
+"dist": 45,
+"off": 0.55,
+"toff": 0.2,
+"h": 1.2
+}
+},
+{
+"src": "render/03.jpg",
+"th": "render/03_th.jpg",
+"w": 2200,
+"h": 1375,
+"ed": "A",
+"cap": "Edificio A, viale alberato",
+"view": {
+"b": "A",
+"t": "eye",
+"d": "D",
+"dist": 40,
+"off": 0.1
+}
+},
+{
+"src": "render/04.jpg",
+"th": "render/04_th.jpg",
+"w": 2200,
+"h": 1238,
+"ed": "B",
+"cap": "Edificio B e la tettoia",
+"view": {
+"b": "B",
+"t": "eye",
+"d": "UL",
+"dist": 25
+}
+},
+{
+"src": "render/05.jpg",
+"th": "render/05_th.jpg",
+"w": 2200,
+"h": 1238,
+"ed": "B",
+"cap": "Edificio B, la tettoia e il prato",
+"view": {
+"b": "B",
+"t": "eye",
+"d": "L",
+"dist": 20,
+"off": -0.6
+}
+},
+{
+"src": "render/06.jpg",
+"th": "render/06_th.jpg",
+"w": 2200,
+"h": 1238,
+"ed": "B",
+"cap": "Edificio B e la tettoia dal piazzale",
+"view": {
+"b": "B",
+"t": "eye",
+"d": "UL",
+"dist": 45,
+"h": 6
+}
+},
+{
+"src": "render/07.jpg",
+"th": "render/07_th.jpg",
+"w": 2200,
+"h": 1238,
+"ed": "C",
+"cap": "Edificio C, fronte sul parcheggio",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "R",
+"dist": 55,
+"h": 1.7
+}
+},
+{
+"src": "render/08.jpg",
+"th": "render/08_th.jpg",
+"w": 2200,
+"h": 1238,
+"ed": "C",
+"cap": "Edificio C, arrivo dal parcheggio",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "R",
+"dist": 40,
+"off": 0.2
+}
+},
+{
+"src": "render/09.jpg",
+"th": "render/09_th.jpg",
+"w": 2200,
+"h": 1238,
+"ed": "C",
+"cap": "Edificio C, interno con capriate in legno",
+"view": {
+"b": "C",
+"t": "in",
+"d": "R",
+"pos": 0.7,
+"off": 0.1,
+"lv": 0
+}
+},
+{
+"src": "render/10.jpg",
+"th": "render/10_th.jpg",
+"w": 2200,
+"h": 1238,
+"ed": "C",
+"cap": "Edificio C, interno con capriate e finestre",
+"view": {
+"b": "C",
+"t": "in",
+"d": "L",
+"pos": 0.7,
+"off": -0.2,
+"lv": 0
+}
+},
+{
+"src": "render/11.jpg",
+"th": "render/11_th.jpg",
+"w": 2200,
+"h": 1238,
+"ed": "C",
+"cap": "Edificio C, interno con pilastri",
+"view": {
+"b": "C",
+"t": "in",
+"d": "R",
+"pos": 0.6,
+"off": 0.35
+}
+},
+{
+"src": "render/12.jpg",
+"th": "render/12_th.jpg",
+"w": 2200,
+"h": 1238,
+"ed": "C",
+"cap": "Edificio C, campata con pilastri",
+"view": {
+"b": "C",
+"t": "in",
+"d": "R",
+"pos": 0.6,
+"off": 0
+}
+},
+{
+"src": "render/13.jpg",
+"th": "render/13_th.jpg",
+"w": 2200,
+"h": 1238,
+"ed": "C",
+"cap": "Edificio C, capriate e lucernari",
+"view": {
+"b": "C",
+"t": "in",
+"d": "L",
+"pos": 0.6,
+"off": -0.1
+}
+},
+{
+"src": "render/14.jpg",
+"th": "render/14_th.jpg",
+"w": 2200,
+"h": 1238,
+"ed": "C",
+"cap": "Edificio C, soppalco",
+"view": {
+"b": "C",
+"t": "in",
+"d": "L",
+"pos": 0.5,
+"off": 0.25,
+"lv": 1
+}
+},
+{
+"src": "render/15.jpg",
+"th": "render/15_th.jpg",
+"w": 2200,
+"h": 1238,
+"ed": "F",
+"cap": "Edificio F, corte e vetrocemento",
+"view": {
+"b": "F",
+"t": "eye",
+"d": "D",
+"dist": 20
+}
+},
+{
+"src": "render/16.jpg",
+"th": "render/16_th.jpg",
+"w": 2200,
+"h": 1238,
+"ed": "F",
+"cap": "Edificio F con la torre dell'acqua",
+"view": {
+"b": "F",
+"t": "eye",
+"d": "D",
+"dist": 30
+}
+},
+{
+"src": "render/17.jpg",
+"th": "render/17_th.jpg",
+"w": 2200,
+"h": 1499,
+"ed": "F",
+"cap": "Edificio F, fronte sulla corte",
+"view": {
+"b": "F",
+"t": "eye",
+"d": "DL",
+"dist": 25
+}
+},
+{
+"src": "render/18.jpg",
+"th": "render/18_th.jpg",
+"w": 2000,
+"h": 1500,
+"ed": "F",
+"cap": "Edificio F, mensa aziendale",
+"view": {
+"b": "F",
+"t": "in",
+"d": "R",
+"pos": 0.5,
+"lv": 0
+}
+},
+{
+"src": "render/19.jpg",
+"th": "render/19_th.jpg",
+"w": 2200,
+"h": 1238,
+"ed": "I",
+"cap": "Edificio I, fronte di carico",
+"view": {
+"b": "I",
+"t": "eye",
+"d": "D",
+"dist": 30
+}
+}
+]

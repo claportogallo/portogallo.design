@@ -1,0 +1,358 @@
+[
+{
+"src": "foto/01.jpg",
+"th": "foto/01_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "L",
+"dist": 7,
+"off": 0.75,
+"toff": 0.3,
+"ty": 4
+}
+},
+{
+"src": "foto/02.jpg",
+"th": "foto/02_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025"
+},
+{
+"src": "foto/03.jpg",
+"th": "foto/03_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "L",
+"dist": 6,
+"off": -0.8,
+"toff": 0.2,
+"ty": 4
+}
+},
+{
+"src": "foto/04.jpg",
+"th": "foto/04_th.jpg",
+"w": 2000,
+"h": 1481,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "L",
+"dist": 6,
+"off": -0.75,
+"toff": 0.2,
+"ty": 4
+}
+},
+{
+"src": "foto/05.jpg",
+"th": "foto/05_th.jpg",
+"w": 2000,
+"h": 1117,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "L",
+"dist": 18,
+"off": 0.2
+}
+},
+{
+"src": "foto/06.jpg",
+"th": "foto/06_th.jpg",
+"w": 2000,
+"h": 1492,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "L",
+"dist": 10,
+"off": 0.5
+}
+},
+{
+"src": "foto/07.jpg",
+"th": "foto/07_th.jpg",
+"w": 2000,
+"h": 1502,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "L",
+"dist": 8,
+"off": 0.85,
+"toff": 0.2
+}
+},
+{
+"src": "foto/08.jpg",
+"th": "foto/08_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "L",
+"dist": 8,
+"off": 0.9,
+"toff": 0.3
+}
+},
+{
+"src": "foto/09.jpg",
+"th": "foto/09_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "I",
+"t": "eye",
+"d": "D",
+"dist": 20
+}
+},
+{
+"src": "foto/10.jpg",
+"th": "foto/10_th.jpg",
+"w": 1499,
+"h": 2000,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "I",
+"t": "eye",
+"d": "D",
+"dist": 14
+}
+},
+{
+"src": "foto/11.jpg",
+"th": "foto/11_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "I",
+"t": "eye",
+"d": "L",
+"dist": 6,
+"off": 0.8
+}
+},
+{
+"src": "foto/12.jpg",
+"th": "foto/12_th.jpg",
+"w": 1598,
+"h": 2000,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "I",
+"t": "eye",
+"d": "L",
+"dist": 6,
+"off": 0.8
+}
+},
+{
+"src": "foto/13.jpg",
+"th": "foto/13_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "R",
+"dist": 12,
+"off": -0.95,
+"toff": -0.3
+}
+},
+{
+"src": "foto/14.jpg",
+"th": "foto/14_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "F",
+"t": "eye",
+"d": "U",
+"dist": 10
+}
+},
+{
+"src": "foto/15.jpg",
+"th": "foto/15_th.jpg",
+"w": 1500,
+"h": 2000,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "F",
+"t": "eye",
+"d": "U",
+"dist": 8
+}
+},
+{
+"src": "foto/16.jpg",
+"th": "foto/16_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "R",
+"dist": 45,
+"off": -0.65,
+"toff": -0.6
+}
+},
+{
+"src": "foto/17.jpg",
+"th": "foto/17_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "R",
+"dist": 40,
+"off": -0.8,
+"toff": -0.8
+}
+},
+{
+"src": "foto/18.jpg",
+"th": "foto/18_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "R",
+"dist": 55,
+"off": 0.5,
+"toff": -0.2
+}
+},
+{
+"src": "foto/19.jpg",
+"th": "foto/19_th.jpg",
+"w": 2000,
+"h": 1456,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "R",
+"dist": 45
+}
+},
+{
+"src": "foto/20.jpg",
+"th": "foto/20_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "R",
+"dist": 40,
+"off": 0.3,
+"toff": 0.3
+}
+},
+{
+"src": "foto/21.jpg",
+"th": "foto/21_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "R",
+"dist": 8,
+"off": 0.8,
+"toff": -0.2
+}
+},
+{
+"src": "foto/22.jpg",
+"th": "foto/22_th.jpg",
+"w": 1500,
+"h": 2000,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "R",
+"dist": 5,
+"off": -0.9,
+"toff": 0.3
+}
+},
+{
+"src": "foto/23.jpg",
+"th": "foto/23_th.jpg",
+"w": 2000,
+"h": 1494,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "R",
+"dist": 6,
+"off": 0.9,
+"toff": -0.3
+}
+},
+{
+"src": "foto/24.jpg",
+"th": "foto/24_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "R",
+"dist": 7,
+"off": 0.5,
+"toff": 0.1
+}
+},
+{
+"src": "foto/25.jpg",
+"th": "foto/25_th.jpg",
+"w": 2000,
+"h": 1500,
+"cap": "L'opera finita, settembre 2025",
+"view": {
+"b": "C",
+"t": "eye",
+"d": "R",
+"dist": 4,
+"off": 0.6,
+"toff": -0.2
+}
+}
+]

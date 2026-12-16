@@ -1,0 +1,1161 @@
+[
+{
+"ed": "A",
+"code": "A.02.02",
+"title": "Pianta piano terra",
+"grp": "Piante",
+"img": "tavole/A_02_02.jpg",
+"th": "tavole/A_02_02_th.jpg",
+"pdf": "tavole/A_02_02.pdf",
+"w": 4000,
+"h": 2437,
+"hs": [
+{
+"x": 0.05,
+"y": 0.05,
+"w": 0.72,
+"h": 0.9,
+"label": "Pianta piano terra",
+"view": {
+"b": "A",
+"t": "plan",
+"lv": 0
+}
+}
+]
+},
+{
+"ed": "A",
+"code": "A.02.03",
+"title": "Pianta piano primo",
+"grp": "Piante",
+"img": "tavole/A_02_03.jpg",
+"th": "tavole/A_02_03_th.jpg",
+"pdf": "tavole/A_02_03.pdf",
+"w": 4000,
+"h": 2437,
+"hs": [
+{
+"x": 0.05,
+"y": 0.05,
+"w": 0.72,
+"h": 0.9,
+"label": "Pianta piano primo",
+"view": {
+"b": "A",
+"t": "plan",
+"lv": 1
+}
+}
+]
+},
+{
+"ed": "A",
+"code": "A.02.04",
+"title": "Pianta piano sottotetto",
+"grp": "Piante",
+"img": "tavole/A_02_04.jpg",
+"th": "tavole/A_02_04_th.jpg",
+"pdf": "tavole/A_02_04.pdf",
+"w": 4000,
+"h": 2437,
+"hs": [
+{
+"x": 0.05,
+"y": 0.05,
+"w": 0.72,
+"h": 0.9,
+"label": "Pianta sottotetto",
+"view": {
+"b": "A",
+"t": "plan",
+"lv": 2
+}
+}
+]
+},
+{
+"ed": "A",
+"code": "A.02.05",
+"title": "Pianta piano copertura",
+"grp": "Piante",
+"img": "tavole/A_02_05.jpg",
+"th": "tavole/A_02_05_th.jpg",
+"pdf": "tavole/A_02_05.pdf",
+"w": 4000,
+"h": 2571,
+"hs": [
+{
+"x": 0.05,
+"y": 0.05,
+"w": 0.72,
+"h": 0.9,
+"label": "Pianta copertura",
+"view": {
+"b": "A",
+"t": "plan"
+}
+}
+]
+},
+{
+"ed": "A",
+"code": "A.06",
+"title": "Abachi muri di progetto",
+"grp": "Abachi",
+"img": "tavole/ARC_A_06_XX_r0_ABACH.jpg",
+"th": "tavole/ARC_A_06_XX_r0_ABACH_th.jpg",
+"pdf": "tavole/ARC_A_06_XX_r0_ABACH.pdf",
+"w": 4000,
+"h": 2830,
+"hs": [
+{
+"x": 0.05,
+"y": 0.05,
+"w": 0.72,
+"h": 0.9,
+"label": "Abachi muri di progetto",
+"view": {
+"b": "A",
+"t": "axo"
+}
+}
+]
+},
+{
+"ed": "A",
+"code": "A.02.03 cucina",
+"title": "Pianta piano primo, dettaglio cucina",
+"grp": "Dettagli",
+"img": "tavole/H42_AR2_03_Pianta_Pi.jpg",
+"th": "tavole/H42_AR2_03_Pianta_Pi_th.jpg",
+"pdf": "tavole/H42_AR2_03_Pianta_Pi.pdf",
+"w": 1800,
+"h": 2538,
+"hs": [
+{
+"x": 0.05,
+"y": 0.05,
+"w": 0.72,
+"h": 0.9,
+"label": "Piano primo, cucina",
+"view": {
+"b": "A",
+"t": "plan",
+"lv": 1
+}
+}
+]
+},
+{
+"ed": "A",
+"code": "A.06.01",
+"title": "Sala riunioni tipo",
+"grp": "Dettagli",
+"img": "tavole/A_06_01.jpg",
+"th": "tavole/A_06_01_th.jpg",
+"pdf": "tavole/A_06_01.pdf",
+"w": 4000,
+"h": 2830,
+"hs": [
+{
+"x": 0.05,
+"y": 0.05,
+"w": 0.72,
+"h": 0.9,
+"label": "Sala riunioni tipo",
+"view": {
+"b": "A",
+"t": "axo"
+}
+}
+]
+},
+{
+"ed": "A",
+"code": "A.06.02",
+"title": "Ufficio tipo",
+"grp": "Dettagli",
+"img": "tavole/A_06_02.jpg",
+"th": "tavole/A_06_02_th.jpg",
+"pdf": "tavole/A_06_02.pdf",
+"w": 4000,
+"h": 2288,
+"hs": [
+{
+"x": 0.05,
+"y": 0.05,
+"w": 0.72,
+"h": 0.9,
+"label": "Ufficio tipo",
+"view": {
+"b": "A",
+"t": "axo"
+}
+}
+]
+},
+{
+"ed": "A",
+"code": "A.06.03",
+"title": "Scala blocco A1",
+"grp": "Dettagli",
+"img": "tavole/A_06_03.jpg",
+"th": "tavole/A_06_03_th.jpg",
+"pdf": "tavole/A_06_03.pdf",
+"w": 4000,
+"h": 2830,
+"hs": [
+{
+"x": 0.05,
+"y": 0.05,
+"w": 0.72,
+"h": 0.9,
+"label": "Scala blocco a1",
+"view": {
+"b": "A",
+"t": "axo"
+}
+}
+]
+},
+{
+"ed": "A",
+"code": "A.06.04",
+"title": "Scala blocco A2",
+"grp": "Dettagli",
+"img": "tavole/A_06_04.jpg",
+"th": "tavole/A_06_04_th.jpg",
+"pdf": "tavole/A_06_04.pdf",
+"w": 4000,
+"h": 2830,
+"hs": [
+{
+"x": 0.05,
+"y": 0.05,
+"w": 0.72,
+"h": 0.9,
+"label": "Scala blocco a2",
+"view": {
+"b": "A",
+"t": "axo"
+}
+}
+]
+},
+{
+"ed": "A",
+"code": "A.06.05",
+"title": "Scala di collegamento con il blocco C",
+"grp": "Dettagli",
+"img": "tavole/A_06_05.jpg",
+"th": "tavole/A_06_05_th.jpg",
+"pdf": "tavole/A_06_05.pdf",
+"w": 4000,
+"h": 2830,
+"hs": [
+{
+"x": 0.05,
+"y": 0.05,
+"w": 0.72,
+"h": 0.9,
+"label": "Scala di collegamento blocco c",
+"view": {
+"b": "A",
+"t": "axo"
+}
+}
+]
+},
+{
+"ed": "B",
+"code": "B.02.00",
+"title": "Planimetria generale",
+"grp": "Piante",
+"img": "tavole/B_02_00.jpg",
+"th": "tavole/B_02_00_th.jpg",
+"pdf": "tavole/B_02_00.pdf",
+"w": 4000,
+"h": 2830,
+"hs": [
+{
+"x": 0.05,
+"y": 0.12,
+"w": 0.74,
+"h": 0.76,
+"label": "Planimetria del complesso",
+"view": {
+"b": "all",
+"t": "plan"
+}
+}
+]
+},
+{
+"ed": "B",
+"code": "B.02.01",
+"title": "Pianta piano terra",
+"grp": "Piante",
+"img": "tavole/B_02_01.jpg",
+"th": "tavole/B_02_01_th.jpg",
+"pdf": "tavole/B_02_01.pdf",
+"w": 4000,
+"h": 1750,
+"hs": [
+{
+"x": 0.06,
+"y": 0.09,
+"w": 0.74,
+"h": 0.82,
+"label": "Pianta piano terra",
+"view": {
+"b": "B",
+"t": "plan",
+"lv": 0
+}
+}
+]
+},
+{
+"ed": "B",
+"code": "B.02.02",
+"title": "Pianta piano soppalchi",
+"grp": "Piante",
+"img": "tavole/B_02_02.jpg",
+"th": "tavole/B_02_02_th.jpg",
+"pdf": "tavole/B_02_02.pdf",
+"w": 4000,
+"h": 1750,
+"hs": [
+{
+"x": 0.06,
+"y": 0.09,
+"w": 0.74,
+"h": 0.82,
+"label": "Pianta soppalchi",
+"view": {
+"b": "B",
+"t": "plan",
+"lv": 1
+}
+}
+]
+},
+{
+"ed": "B",
+"code": "B.02.03",
+"title": "Pianta coperture",
+"grp": "Piante",
+"img": "tavole/B_02_03.jpg",
+"th": "tavole/B_02_03_th.jpg",
+"pdf": "tavole/B_02_03.pdf",
+"w": 4000,
+"h": 1750,
+"hs": [
+{
+"x": 0.06,
+"y": 0.09,
+"w": 0.74,
+"h": 0.82,
+"label": "Pianta coperture",
+"view": {
+"b": "B",
+"t": "plan"
+}
+}
+]
+},
+{
+"ed": "B",
+"code": "B.03.01",
+"title": "Prospetti 1-1 / 2-2",
+"grp": "Prospetti e sezioni",
+"img": "tavole/B_03_01.jpg",
+"th": "tavole/B_03_01_th.jpg",
+"pdf": "tavole/B_03_01.pdf",
+"w": 4000,
+"h": 2285,
+"hs": [
+{
+"x": 0.065,
+"y": 0.1,
+"w": 0.735,
+"h": 0.42,
+"label": "Prospetto 1-1",
+"view": {
+"b": "B",
+"t": "elev",
+"d": "L"
+}
+},
+{
+"x": 0.065,
+"y": 0.53,
+"w": 0.735,
+"h": 0.37,
+"label": "Prospetto 2-2",
+"view": {
+"b": "B",
+"t": "elev",
+"d": "U"
+}
+}
+]
+},
+{
+"ed": "B",
+"code": "B.03.02",
+"title": "Prospetti 3-3 / 4-4",
+"grp": "Prospetti e sezioni",
+"img": "tavole/B_03_02.jpg",
+"th": "tavole/B_03_02_th.jpg",
+"pdf": "tavole/B_03_02.pdf",
+"w": 4000,
+"h": 2288,
+"hs": [
+{
+"x": 0.065,
+"y": 0.1,
+"w": 0.735,
+"h": 0.42,
+"label": "Prospetto 3-3",
+"view": {
+"b": "B",
+"t": "elev",
+"d": "R"
+}
+},
+{
+"x": 0.065,
+"y": 0.53,
+"w": 0.735,
+"h": 0.37,
+"label": "Prospetto 4-4",
+"view": {
+"b": "B",
+"t": "elev",
+"d": "D"
+}
+}
+]
+},
+{
+"ed": "B",
+"code": "B.03.03",
+"title": "Sezioni AA' / BB' / CC'",
+"grp": "Prospetti e sezioni",
+"img": "tavole/B_03_03.jpg",
+"th": "tavole/B_03_03_th.jpg",
+"pdf": "tavole/B_03_03.pdf",
+"w": 4000,
+"h": 1750,
+"hs": [
+{
+"x": 0.065,
+"y": 0.1,
+"w": 0.735,
+"h": 0.42,
+"label": "Sezione AA'",
+"view": {
+"b": "B",
+"t": "sec",
+"d": "D",
+"ax": "U",
+"at": 0.5
+}
+},
+{
+"x": 0.065,
+"y": 0.53,
+"w": 0.37,
+"h": 0.33,
+"label": "Sezione BB'",
+"view": {
+"b": "B",
+"t": "sec",
+"d": "L",
+"ax": "R",
+"at": 0.31
+}
+},
+{
+"x": 0.435,
+"y": 0.53,
+"w": 0.37,
+"h": 0.33,
+"label": "Sezione CC'",
+"view": {
+"b": "B",
+"t": "sec",
+"d": "L",
+"ax": "R",
+"at": 0.65
+}
+}
+]
+},
+{
+"ed": "B",
+"code": "B.06.01",
+"title": "Elaborato tecnico della copertura",
+"grp": "Copertura",
+"img": "tavole/B_06_01.jpg",
+"th": "tavole/B_06_01_th.jpg",
+"pdf": "tavole/B_06_01.pdf",
+"w": 4000,
+"h": 2826,
+"hs": [
+{
+"x": 0.06,
+"y": 0.09,
+"w": 0.74,
+"h": 0.82,
+"label": "Copertura",
+"view": {
+"b": "B",
+"t": "plan"
+}
+}
+]
+},
+{
+"ed": "B",
+"code": "B.04.01",
+"title": "Abaco partizioni verticali",
+"grp": "Abachi",
+"img": "tavole/B_04_01.jpg",
+"th": "tavole/B_04_01_th.jpg",
+"pdf": "tavole/B_04_01.pdf",
+"w": 4000,
+"h": 2222,
+"hs": [
+{
+"x": 0.06,
+"y": 0.09,
+"w": 0.74,
+"h": 0.82,
+"label": "Abaco partizioni verticali",
+"view": {
+"b": "B",
+"t": "axo"
+}
+}
+]
+},
+{
+"ed": "B",
+"code": "B.04.02",
+"title": "Abaco partizioni inclinate e orizzontali",
+"grp": "Abachi",
+"img": "tavole/B_04_02.jpg",
+"th": "tavole/B_04_02_th.jpg",
+"pdf": "tavole/B_04_02.pdf",
+"w": 4000,
+"h": 2000,
+"hs": [
+{
+"x": 0.06,
+"y": 0.09,
+"w": 0.74,
+"h": 0.82,
+"label": "Abaco partizioni inclinate e orizzontali",
+"view": {
+"b": "B",
+"t": "axo"
+}
+}
+]
+},
+{
+"ed": "B",
+"code": "B.04.03",
+"title": "Abaco serramenti vetrati",
+"grp": "Abachi",
+"img": "tavole/B_04_03.jpg",
+"th": "tavole/B_04_03_th.jpg",
+"pdf": "tavole/B_04_03.pdf",
+"w": 1650,
+"h": 1275,
+"hs": [
+{
+"x": 0.06,
+"y": 0.09,
+"w": 0.74,
+"h": 0.82,
+"label": "Abaco serramenti vetrati",
+"view": {
+"b": "B",
+"t": "axo"
+}
+}
+]
+},
+{
+"ed": "B",
+"code": "B.05.01",
+"title": "Dettagli tipici, partizione esterna e shed",
+"grp": "Dettagli",
+"img": "tavole/B_05_01.jpg",
+"th": "tavole/B_05_01_th.jpg",
+"pdf": "tavole/B_05_01.pdf",
+"w": 1650,
+"h": 1275,
+"hs": [
+{
+"x": 0.06,
+"y": 0.09,
+"w": 0.74,
+"h": 0.82,
+"label": "Dettagli tipici, partizione esterna e shed",
+"view": {
+"b": "B",
+"t": "axo"
+}
+}
+]
+},
+{
+"ed": "B",
+"code": "B.05.02",
+"title": "Dettagli tipici, partizioni esterne",
+"grp": "Dettagli",
+"img": "tavole/B_05_02.jpg",
+"th": "tavole/B_05_02_th.jpg",
+"pdf": "tavole/B_05_02.pdf",
+"w": 1650,
+"h": 1275,
+"hs": [
+{
+"x": 0.06,
+"y": 0.09,
+"w": 0.74,
+"h": 0.82,
+"label": "Dettagli tipici, partizioni esterne",
+"view": {
+"b": "B",
+"t": "axo"
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.02.00",
+"title": "Planimetria generale",
+"grp": "Piante",
+"img": "tavole/C_02_00.jpg",
+"th": "tavole/C_02_00_th.jpg",
+"pdf": "tavole/C_02_00.pdf",
+"w": 4000,
+"h": 2264,
+"hs": [
+{
+"x": 0.01,
+"y": 0.02,
+"w": 0.85,
+"h": 0.96,
+"label": "Planimetria del complesso",
+"view": {
+"b": "all",
+"t": "plan"
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.02.01",
+"title": "Pianta piano interrato",
+"grp": "Piante",
+"img": "tavole/C_02_01.jpg",
+"th": "tavole/C_02_01_th.jpg",
+"pdf": "tavole/C_02_01.pdf",
+"w": 4000,
+"h": 2830,
+"hs": [
+{
+"x": 0.01,
+"y": 0.02,
+"w": 0.85,
+"h": 0.96,
+"label": "Pianta piano interrato",
+"view": {
+"b": "C",
+"t": "plan",
+"lv": 0
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.02.02",
+"title": "Pianta piano terra",
+"grp": "Piante",
+"img": "tavole/C_02_02.jpg",
+"th": "tavole/C_02_02_th.jpg",
+"pdf": "tavole/C_02_02.pdf",
+"w": 4000,
+"h": 2830,
+"hs": [
+{
+"x": 0.01,
+"y": 0.02,
+"w": 0.85,
+"h": 0.96,
+"label": "Pianta piano terra",
+"view": {
+"b": "C",
+"t": "plan",
+"lv": 1
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.02.03",
+"title": "Pianta piano terra, soppalchi",
+"grp": "Piante",
+"img": "tavole/C_02_03.jpg",
+"th": "tavole/C_02_03_th.jpg",
+"pdf": "tavole/C_02_03.pdf",
+"w": 4000,
+"h": 2830,
+"hs": [
+{
+"x": 0.01,
+"y": 0.02,
+"w": 0.85,
+"h": 0.96,
+"label": "Pianta soppalchi",
+"view": {
+"b": "C",
+"t": "plan",
+"lv": 1,
+"cut": 4.6
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.02.04",
+"title": "Pianta piano primo",
+"grp": "Piante",
+"img": "tavole/C_02_04.jpg",
+"th": "tavole/C_02_04_th.jpg",
+"pdf": "tavole/C_02_04.pdf",
+"w": 4000,
+"h": 2830,
+"hs": [
+{
+"x": 0.01,
+"y": 0.02,
+"w": 0.85,
+"h": 0.96,
+"label": "Pianta piano primo",
+"view": {
+"b": "C",
+"t": "plan",
+"lv": 2
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.02.05",
+"title": "Pianta piano copertura",
+"grp": "Piante",
+"img": "tavole/C_02_05.jpg",
+"th": "tavole/C_02_05_th.jpg",
+"pdf": "tavole/C_02_05.pdf",
+"w": 4000,
+"h": 2830,
+"hs": [
+{
+"x": 0.01,
+"y": 0.02,
+"w": 0.85,
+"h": 0.96,
+"label": "Pianta copertura",
+"view": {
+"b": "C",
+"t": "plan"
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.03.01",
+"title": "Prospetti 1-1 / 2-2",
+"grp": "Prospetti e sezioni",
+"img": "tavole/C_03_01.jpg",
+"th": "tavole/C_03_01_th.jpg",
+"pdf": "tavole/C_03_01.pdf",
+"w": 4000,
+"h": 1842,
+"hs": [
+{
+"x": 0.01,
+"y": 0.06,
+"w": 0.85,
+"h": 0.43,
+"label": "Prospetto 1-1",
+"view": {
+"b": "C",
+"t": "elev",
+"d": "L"
+}
+},
+{
+"x": 0.01,
+"y": 0.52,
+"w": 0.85,
+"h": 0.46,
+"label": "Prospetto 2-2",
+"view": {
+"b": "C",
+"t": "elev",
+"d": "R"
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.03.02",
+"title": "Prospetti 3-3 / 4-4",
+"grp": "Prospetti e sezioni",
+"img": "tavole/C_03_02.jpg",
+"th": "tavole/C_03_02_th.jpg",
+"pdf": "tavole/C_03_02.pdf",
+"w": 4000,
+"h": 1842,
+"hs": [
+{
+"x": 0.01,
+"y": 0.06,
+"w": 0.85,
+"h": 0.43,
+"label": "Prospetto 3-3",
+"view": {
+"b": "C",
+"t": "elev",
+"d": "D"
+}
+},
+{
+"x": 0.01,
+"y": 0.52,
+"w": 0.85,
+"h": 0.46,
+"label": "Prospetto 4-4",
+"view": {
+"b": "C",
+"t": "elev",
+"d": "U"
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.03.03",
+"title": "Sezioni AA' / BB'",
+"grp": "Prospetti e sezioni",
+"img": "tavole/C_03_03.jpg",
+"th": "tavole/C_03_03_th.jpg",
+"pdf": "tavole/C_03_03.pdf",
+"w": 4000,
+"h": 1842,
+"hs": [
+{
+"x": 0.01,
+"y": 0.06,
+"w": 0.85,
+"h": 0.43,
+"label": "Sezione AA'",
+"view": {
+"b": "C",
+"t": "sec",
+"d": "L",
+"ax": "R",
+"at": 0.08
+}
+},
+{
+"x": 0.01,
+"y": 0.52,
+"w": 0.85,
+"h": 0.46,
+"label": "Sezione BB'",
+"view": {
+"b": "C",
+"t": "sec",
+"d": "L",
+"ax": "R",
+"at": 0.4
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.03.04",
+"title": "Sezioni CC' / DD'",
+"grp": "Prospetti e sezioni",
+"img": "tavole/C_03_04.jpg",
+"th": "tavole/C_03_04_th.jpg",
+"pdf": "tavole/C_03_04.pdf",
+"w": 4000,
+"h": 1842,
+"hs": [
+{
+"x": 0.01,
+"y": 0.06,
+"w": 0.85,
+"h": 0.43,
+"label": "Sezione CC'",
+"view": {
+"b": "C",
+"t": "sec",
+"d": "D",
+"ax": "U",
+"at": 0.75
+}
+},
+{
+"x": 0.01,
+"y": 0.52,
+"w": 0.85,
+"h": 0.46,
+"label": "Sezione DD'",
+"view": {
+"b": "C",
+"t": "sec",
+"d": "D",
+"ax": "U",
+"at": 0.4
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.03.05",
+"title": "Sezioni EE' / FF'",
+"grp": "Prospetti e sezioni",
+"img": "tavole/C_03_05.jpg",
+"th": "tavole/C_03_05_th.jpg",
+"pdf": "tavole/C_03_05.pdf",
+"w": 4000,
+"h": 1842,
+"hs": [
+{
+"x": 0.01,
+"y": 0.06,
+"w": 0.85,
+"h": 0.43,
+"label": "Sezione EE'",
+"view": {
+"b": "C",
+"t": "sec",
+"d": "D",
+"ax": "U",
+"at": 0.3
+}
+},
+{
+"x": 0.01,
+"y": 0.52,
+"w": 0.85,
+"h": 0.46,
+"label": "Sezione FF'",
+"view": {
+"b": "C",
+"t": "sec",
+"d": "D",
+"ax": "U",
+"at": 0.08
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.07.01",
+"title": "Pianta copertura, sistema anticaduta",
+"grp": "Copertura",
+"img": "tavole/C_07_01.jpg",
+"th": "tavole/C_07_01_th.jpg",
+"pdf": "tavole/C_07_01.pdf",
+"w": 3721,
+"h": 1755,
+"hs": [
+{
+"x": 0.01,
+"y": 0.02,
+"w": 0.85,
+"h": 0.96,
+"label": "Copertura",
+"view": {
+"b": "C",
+"t": "plan"
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.04.01.1",
+"title": "Piano interrato, stralcio 1",
+"grp": "Piante di dettaglio",
+"img": "tavole/C_04_01_1.jpg",
+"th": "tavole/C_04_01_1_th.jpg",
+"pdf": "tavole/C_04_01_1.pdf",
+"w": 4000,
+"h": 2185,
+"hs": [
+{
+"x": 0.01,
+"y": 0.02,
+"w": 0.85,
+"h": 0.96,
+"label": "Piano interrato, stralcio 1",
+"view": {
+"b": "C",
+"t": "plan",
+"lv": 0
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.04.01.2",
+"title": "Piano interrato, stralcio 2",
+"grp": "Piante di dettaglio",
+"img": "tavole/C_04_01_2.jpg",
+"th": "tavole/C_04_01_2_th.jpg",
+"pdf": "tavole/C_04_01_2.pdf",
+"w": 4000,
+"h": 2185,
+"hs": [
+{
+"x": 0.01,
+"y": 0.02,
+"w": 0.85,
+"h": 0.96,
+"label": "Piano interrato, stralcio 2",
+"view": {
+"b": "C",
+"t": "plan",
+"lv": 0
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.04.02.1",
+"title": "Piano terra, stralcio 1",
+"grp": "Piante di dettaglio",
+"img": "tavole/C_04_02_1.jpg",
+"th": "tavole/C_04_02_1_th.jpg",
+"pdf": "tavole/C_04_02_1.pdf",
+"w": 4000,
+"h": 2185,
+"hs": [
+{
+"x": 0.01,
+"y": 0.02,
+"w": 0.85,
+"h": 0.96,
+"label": "Piano terra, stralcio 1",
+"view": {
+"b": "C",
+"t": "plan",
+"lv": 1
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.04.02.2",
+"title": "Piano terra, stralcio 2",
+"grp": "Piante di dettaglio",
+"img": "tavole/C_04_02_2.jpg",
+"th": "tavole/C_04_02_2_th.jpg",
+"pdf": "tavole/C_04_02_2.pdf",
+"w": 4000,
+"h": 2185,
+"hs": [
+{
+"x": 0.01,
+"y": 0.02,
+"w": 0.85,
+"h": 0.96,
+"label": "Piano terra, stralcio 2",
+"view": {
+"b": "C",
+"t": "plan",
+"lv": 1
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.04.03.1",
+"title": "Piano primo, stralcio 1",
+"grp": "Piante di dettaglio",
+"img": "tavole/C_04_03_1.jpg",
+"th": "tavole/C_04_03_1_th.jpg",
+"pdf": "tavole/C_04_03_1.pdf",
+"w": 4000,
+"h": 2185,
+"hs": [
+{
+"x": 0.01,
+"y": 0.02,
+"w": 0.85,
+"h": 0.96,
+"label": "Piano primo, stralcio 1",
+"view": {
+"b": "C",
+"t": "plan",
+"lv": 2
+}
+}
+]
+},
+{
+"ed": "C",
+"code": "C.04.03.2",
+"title": "Piano primo, stralcio 2",
+"grp": "Piante di dettaglio",
+"img": "tavole/C_04_03_2.jpg",
+"th": "tavole/C_04_03_2_th.jpg",
+"pdf": "tavole/C_04_03_2.pdf",
+"w": 4000,
+"h": 2185,
+"hs": [
+{
+"x": 0.01,
+"y": 0.02,
+"w": 0.85,
+"h": 0.96,
+"label": "Piano primo, stralcio 2",
+"view": {
+"b": "C",
+"t": "plan",
+"lv": 2
+}
+}
+]
+}
+]
