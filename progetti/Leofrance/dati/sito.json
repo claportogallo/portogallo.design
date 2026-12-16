@@ -515,6 +515,91 @@
    "fov": 72,
    "clip": null,
    "sec": null
+  },
+  "img:render/15.jpg": {
+   "b": "F",
+   "t": "cam",
+   "pos": [
+    277.55,
+    6.26,
+    57.93
+   ],
+   "tgt": [
+    268.52,
+    6.1,
+    63.37
+   ],
+   "fov": 55,
+   "clip": null,
+   "sec": null
+  },
+  "img:render/16.jpg": {
+   "b": "F",
+   "t": "cam",
+   "pos": [
+    277.92,
+    6.03,
+    88.27
+   ],
+   "tgt": [
+    244.93,
+    5.42,
+    67.06
+   ],
+   "fov": 55,
+   "clip": null,
+   "sec": null
+  },
+  "img:render/17.jpg": {
+   "b": "F",
+   "t": "cam",
+   "pos": [
+    277.87,
+    4.6,
+    90.92
+   ],
+   "tgt": [
+    246.21,
+    4,
+    70.37
+   ],
+   "fov": 55,
+   "clip": null,
+   "sec": null
+  },
+  "img:render/18.jpg": {
+   "b": "F",
+   "t": "cam",
+   "pos": [
+    256.47,
+    1.45,
+    75.97
+   ],
+   "tgt": [
+    212.45,
+    0.76,
+    75.97
+   ],
+   "fov": 72,
+   "clip": null,
+   "sec": null
+  },
+  "img:render/19.jpg": {
+   "b": "I",
+   "t": "cam",
+   "pos": [
+    177.77,
+    3.91,
+    43.43
+   ],
+   "tgt": [
+    184.3,
+    3.69,
+    55.87
+   ],
+   "fov": 55,
+   "clip": null,
+   "sec": null
   }
  },
  "base": {
